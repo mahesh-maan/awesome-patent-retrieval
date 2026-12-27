@@ -75,6 +75,7 @@ This is a curated list of resources for patent data mining, information retrieva
 * [Orbit Intelligence](https://orbit.com/)
 * [Dorothy AI](https://www.dorothyai.com/)
 * [Similari](https://similari.com/)
+* [IPtorch](https://iptorch.com/)
 
 ## Other tools
 
